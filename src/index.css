@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand Colors */
+  --color-emerald-deep: #0F4C3A;
+  --color-black-matte: #111111;
+  --color-ivory-warm: #F8F5F0;
+  --color-beige-soft: #E8DFD1;
+  --color-gold-accent: #C8A24D;
+  
+  /* Extended Color Palette */
+  --color-emerald-light: #1a7a5e;
+  --color-emerald-dark: #0a3627;
+  --color-gold-light: #d4b56a;
+  --color-gold-dark: #a38840;
+  
+  /* Typography */
+  --font-family-serif: 'Playfair Display', serif;
+  --font-family-sans: 'Inter', system-ui, sans-serif;
+  
+  /* Custom spacing for luxury feel */
+  --spacing-section: 6rem;
+}
+
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-family-sans);
+  background-color: var(--color-ivory-warm);
+  color: var(--color-black-matte);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-family-serif);
+  font-weight: 500;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar for premium feel */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-beige-soft);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-emerald-deep);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-emerald-light);
+}
